@@ -21,7 +21,7 @@ const pageTitles = {
   subscribe: 'Оформление подписки — Бриф Pro',
   status: 'Статус платежа — Бриф',
   privacy: 'Политика конфиденциальности — Бриф',
-  terms: 'Публичная оферта — Бриф',
+  terms: 'Пользовательское соглашение — Бриф',
   support: 'Поддержка — Бриф',
 };
 
@@ -78,7 +78,6 @@ async function loadPublicConfig() {
     if (Number.isFinite(rubles)) {
       const formattedPrice = new Intl.NumberFormat('ru-RU').format(rubles) + ' ₽';
       document.getElementById('plan-price').textContent = formattedPrice;
-      document.getElementById('checkout-price').textContent = formattedPrice;
     }
     if (Number.isFinite(periodDays) && periodDays > 0) {
       document.getElementById('plan-period').textContent = 'Подписка';
