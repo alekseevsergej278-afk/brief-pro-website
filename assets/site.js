@@ -11,8 +11,6 @@ const pageByPath = {
   [normalizePath(siteBase + '/')]: 'home',
   [normalizePath(siteBase + '/subscribe/')]: 'subscribe',
   [normalizePath(siteBase + '/payment-status/')]: 'status',
-  [normalizePath(siteBase + '/privacy/')]: 'privacy',
-  [normalizePath(siteBase + '/offer/')]: 'terms',
   [normalizePath(siteBase + '/support/')]: 'support',
 };
 
@@ -20,8 +18,6 @@ const pageTitles = {
   home: 'Бриф Pro — заказы для фрилансеров',
   subscribe: 'Оформление подписки — Бриф Pro',
   status: 'Статус платежа — Бриф',
-  privacy: 'Политика конфиденциальности — Бриф',
-  terms: 'Публичная оферта — Бриф',
   support: 'Поддержка — Бриф',
 };
 
